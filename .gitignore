@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/deimos-snappy
+deimos-snappy.so
+deimos-snappy.dylib
+deimos-snappy.dll
+deimos-snappy.a
+deimos-snappy.lib
+deimos-snappy-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst

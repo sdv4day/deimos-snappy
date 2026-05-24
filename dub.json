@@ -1,0 +1,38 @@
+{
+	"authors": [
+		"sdv"
+	],
+	"copyright": "Copyright © 2024, sdv",
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"name": "deimos-snappy",
+	"dependencies": {
+		":static":"*",
+		"silly":"*"
+	},
+	"subPackages": [
+		{
+			"name": "shared",
+			"targetType": "sourceLibrary",
+			"libs-windows-x86_64": [
+				"$PACKAGE_DIR/libs/x64/shared/snappy"
+			],
+			"copyFiles-windows-x86_64": [
+				"$PACKAGE_DIR/libs/x64/shared/snappy.dll"
+			],
+			"libs-linux": [
+				"snappy"
+			]
+		},
+		{
+			"name": "static",
+			"targetType": "sourceLibrary",
+			"libs-windows-x86_64": [
+				"$PACKAGE_DIR/libs/x64/snappy"
+			],
+			"libs-linux": [
+				"snappy"
+			]
+		}
+	]
+}
